@@ -2,32 +2,32 @@
 
 因为这几个工具其中有些官方网站被墙了，所以我找了他们在github的下载地址（github可以直连，本文主要提供电脑windows平台为主的翻墙工具）
 
-①蓝灯：
-https://github.com/getlantern/lantern
+**①蓝灯：**
+**https://github.com/getlantern/lantern**
 推荐指数：★★★★☆
 找到页面这部分，第一个是windows平台的版本。
 
-②赛风：
-http://www.psiphon3.net/zh/download.html 
+**②赛风：**
+**http://www.psiphon3.net/zh/download.html **
 推荐指数：★★★☆☆
 这是个很老牌的软件了，稳定性可以，但是速度一般。
 
 
-③shadowsocks：
-http://www.ishadowsocks.com/#page-top（免费） 
-http://www.ss-link.com（收费）  
+**③shadowsocks：**
+**http://www.ishadowsocks.com/#page-top（免费） **
+**http://www.ss-link.com（收费）  **
 推荐指数：★★★☆☆  
 这个工具简称ss，网上很多以这个为基础的工具，有免费收费。
 我推荐的这2个，第1个是免费，每6小时要换一次密码的。稳定性和速度都可以，缺点是每6个小时要更新一次密码。第2个收费的，7块钱一个月，如果不在意这点小钱，还是挺值得的，毕竟比较省事。
 
-④vpngate：
-https://github.com/waylau/vpngate-mirrors
+**④vpngate：**
+**https://github.com/waylau/vpngate-mirrors**
 推荐指数：★★★☆☆
 这是一个多平台都能用的工具。里面有很多服务器，来自世界各地的志愿者。所以速度有快的也有慢的。
 打开之后，通过列表提供的免翻墙网站进入，可以下载。里面有各个平台教程。
 
-⑤goagent：
-https://github.com/comeforu2012/truth/wiki/ChromePlus
+**⑤goagent：**
+**https://github.com/comeforu2012/truth/wiki/ChromePlus**
 （⑥自由门  ⑦无界浏览​也在这里可以下载，这2个推荐为翻墙后备之用。）
 推荐指数：★★★☆☆
 
