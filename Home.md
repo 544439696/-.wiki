@@ -14,8 +14,8 @@
 
 
 **③shadowsocks：**
-**http://www.ishadowsocks.com/#page-top **
-**http://www.ss-link.com **
+**免费：http://www.ishadowsocks.com/#page-top**
+**收费：http://www.ss-link.com**
 推荐指数：★★★☆☆  
 这个工具简称ss，网上很多以这个为基础的工具，有免费收费。
 我推荐的这2个，第1个是免费，每6小时要换一次密码的。稳定性和速度都可以，缺点是每6个小时要更新一次密码。第2个收费的，7块钱一个月，如果不在意这点小钱，还是挺值得的，毕竟比较省事。
