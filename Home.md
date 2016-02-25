@@ -1,4 +1,4 @@
-科学上网工具
+科学上网/翻墙工具
 
 因为这几个工具其中有些官方网站被墙了，所以我找了他们在github的下载地址（github可以直连，本文主要提供电脑windows平台为主的翻墙工具）
 
@@ -30,8 +30,6 @@ https://github.com/waylau/vpngate-mirrors
 https://github.com/comeforu2012/truth/wiki/ChromePlus
 （⑥自由门  ⑦无界浏览​也在这里可以下载，这2个推荐为翻墙后备之用。）
 推荐指数：★★★☆☆
-
-
 
  
 结束语：
